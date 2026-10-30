@@ -1,16 +1,14 @@
-## Hi there 👋
+#  Hello I'm Talha 
+<h3>ServiceNow Developer & AI/ML Engineer</h3>
 
-<!--
-**TalhaMunir2/TalhaMunir2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 I'm currently working as a **Software Engineer I at DXC**, focusing on enterprise software development and ServiceNow solutions.
 
-Here are some ideas to get you started:
+👯 I'm looking to collaborate on **ServiceNow development, AI-powered applications, and open-source projects**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 I'm looking for help with **advanced AI/ML concepts, enterprise architecture, and scalable software design**.
+
+🌱 I'm currently learning **Artificial Intelligence, Machine Learning, Generative AI, and AI integration with ServiceNow**.
+
+💬 Ask me about **ServiceNow (ITSM, ITOM, FSM, CSM, CMDB), JavaScript, Flow Designer, REST APIs, workflow automation, and AI-powered solutions**.
+
+⚡ Fun fact: I enjoy turning complex business problems into practical software solutions and building AI-powered products from scratch.
